@@ -16,7 +16,7 @@ export default function HomePage() {
         return (
           <p
             key={idx}
-            className="text-base leading-relaxed mb-5 text-gray-800 font-serif"
+            className="text-base leading-relaxed mb-5 text-gray-700 font-serif"
             dangerouslySetInnerHTML={{ __html: section.content ?? "" }}
           />
         );
