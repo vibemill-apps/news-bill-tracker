@@ -77,3 +77,4 @@ export const article: Article = {
   sourceUrl: "https://www.npr.org/2026/06/05/g-s1-126290/up-first-newsletter-immigration-fund-save-act-john-bolton-artificial-intelligence-teachers-brady-atf-doj"
 };
 // recheck this
+// works
